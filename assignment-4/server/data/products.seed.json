@@ -1,0 +1,155 @@
+[
+  {
+    "id": 1,
+    "name": "Graphic Print T-Shirt",
+    "price": 1299,
+    "category": "tops",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?w=800&q=80&auto=format&fit=crop",
+    "description": "A soft, breathable 100% cotton t-shirt with a bold front graphic print. Regular fit with a ribbed crew neck, made for everyday comfort."
+  },
+  {
+    "id": 2,
+    "name": "Cotton Polo Shirt",
+    "price": 1899,
+    "category": "tops",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1623658580851-3b25bf83b4ea?w=800&q=80&auto=format&fit=crop",
+    "description": "A classic polo in breathable cotton piqué with a neat collar and two-button placket. Smart enough for the office, easy enough for weekends."
+  },
+  {
+    "id": 3,
+    "name": "Slim Fit Denim Jeans",
+    "price": 3999,
+    "category": "bottoms",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1714143136372-ddaf8b606da7?w=800&q=80&auto=format&fit=crop",
+    "description": "Slim fit jeans in stretch denim that moves with you. Mid rise, five-pocket styling and a clean tapered leg."
+  },
+  {
+    "id": 4,
+    "name": "Pullover Hoodie",
+    "price": 4499,
+    "category": "outerwear",
+    "gender": "unisex",
+    "image": "https://images.unsplash.com/photo-1620799140188-3b2a02fd9a77?w=800&q=80&auto=format&fit=crop",
+    "description": "A heavyweight fleece hoodie with a roomy hood and kangaroo pocket. Warm, soft and built for cooler days."
+  },
+  {
+    "id": 5,
+    "name": "Denim Jacket",
+    "price": 7999,
+    "category": "outerwear",
+    "gender": "unisex",
+    "image": "https://images.unsplash.com/photo-1611312449408-fcece27cdbb7?w=800&q=80&auto=format&fit=crop",
+    "description": "A timeless denim jacket with a structured collar and button front. Layer it over a tee or a hoodie."
+  },
+  {
+    "id": 6,
+    "name": "Canvas Sneakers",
+    "price": 2199,
+    "category": "footwear",
+    "gender": "unisex",
+    "image": "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=800&q=80&auto=format&fit=crop",
+    "description": "Lightweight low-top canvas sneakers with a cushioned insole and durable rubber sole. Easy to pair with almost anything."
+  },
+  {
+    "id": 7,
+    "name": "Casual Everyday Wear",
+    "price": 9999,
+    "category": "outerwear",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=800&q=80&auto=format&fit=crop",
+    "description": "A lightweight bomber-style jacket with a zip front and ribbed cuffs. An easy layer for cooler evenings."
+  },
+  {
+    "id": 8,
+    "name": "Women's Casual Top",
+    "price": 2499,
+    "category": "tops",
+    "gender": "women",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=800&q=80&auto=format&fit=crop",
+    "description": "A light, flowing casual top with a relaxed fit. Dress it up or keep it laid-back."
+  },
+  {
+    "id": 9,
+    "name": "Classic Crew Tee",
+    "price": 799,
+    "category": "tops",
+    "gender": "unisex",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=800&q=80&auto=format&fit=crop",
+    "description": "The everyday essential: a plain crew neck tee in soft combed cotton that keeps its shape wash after wash."
+  },
+  {
+    "id": 10,
+    "name": "Casual Style Set",
+    "price": 5499,
+    "category": "tops",
+    "gender": "women",
+    "image": "https://images.unsplash.com/photo-1693443688057-85f57b872a3c?w=800&q=80&auto=format&fit=crop",
+    "description": "A coordinated casual set that works as one easy outfit, or mix and match the pieces separately."
+  },
+  {
+    "id": 11,
+    "name": "Leather Lace-Up Boots",
+    "price": 14999,
+    "category": "footwear",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1626432424546-104e5fdbe556?w=800&q=80&auto=format&fit=crop",
+    "description": "Premium brown leather boots with a sturdy sole and classic lace-up front. Built to last for years."
+  },
+  {
+    "id": 12,
+    "name": "Knit Sweater",
+    "price": 3799,
+    "category": "tops",
+    "gender": "women",
+    "image": "https://images.unsplash.com/photo-1574201635302-388dd92a4c3f?w=800&q=80&auto=format&fit=crop",
+    "description": "A cosy grey knit sweater with a relaxed fit. Soft, warm and easy to layer."
+  },
+  {
+    "id": 13,
+    "name": "Classic Straight Jeans",
+    "price": 3499,
+    "category": "bottoms",
+    "gender": "women",
+    "image": "https://images.unsplash.com/photo-1515459961680-58264ee27219?w=800&q=80&auto=format&fit=crop",
+    "description": "Straight-leg jeans in durable dark denim. A comfortable everyday fit with a timeless look."
+  },
+  {
+    "id": 14,
+    "name": "Relaxed Chino Trousers",
+    "price": 3299,
+    "category": "bottoms",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=800&q=80&auto=format&fit=crop",
+    "description": "Tailored cotton-twill chinos with a relaxed straight cut and clean side pockets for effortless daily wear."
+  },
+  {
+    "id": 15,
+    "name": "High-Waist Wide Leg Pants",
+    "price": 3699,
+    "category": "bottoms",
+    "gender": "women",
+    "image": "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?w=800&q=80&auto=format&fit=crop",
+    "description": "Structured high-waisted wide-leg trousers with fluid drape and crisp front pleats."
+  },
+  {
+    "id": 16,
+    "name": "Chunky Running Trainers",
+    "price": 5499,
+    "category": "footwear",
+    "gender": "men",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80&auto=format&fit=crop",
+    "description": "Breathable mesh and suede trainers with a sculpted cushioned sole built for all-day street comfort."
+  },
+  {
+    "id": 17,
+    "name": "Minimalist Leather Loafers",
+    "price": 6299,
+    "category": "footwear",
+    "gender": "women",
+    "image": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=800&q=80&auto=format&fit=crop",
+    "description": "Sleek smooth-finish loafers with a low block heel and cushioned footbed for versatile smart-casual styling."
+  }
+]
