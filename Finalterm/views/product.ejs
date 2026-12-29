@@ -1,18 +1,17 @@
 <%- include('partials/header') %>
+
   <main class="container py-4 flex-grow-1">
     <div class="row g-4">
       <div class="col-12 col-md-6">
-        <img src="https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?w=1000&q=80&auto=format&fit=crop" class="img-fluid w-100" alt="Graphic Print T-Shirt">
+        <img src="<%= product.image %>" class="img-fluid w-100" alt="<%= product.name %>">
       </div>
 
       <div class="col-12 col-md-6">
-        <h1 class="h2">Graphic Print T-Shirt</h1>
-        <p class="detail-price">Rs. 1,990</p>
-
-        <p>
-          A soft, breathable 100% cotton t-shirt with a bold front graphic print. Regular fit with a
-          ribbed crew neck, made for everyday comfort.
-        </p>
+        <h1 class="h2"><%= product.name %></h1>
+        <p class="detail-price">Rs. <%= product.price.toFixed(2) %></p>
+        <p class="text-muted">Category: <%= product.category %></p>
+        <p><%= product.description %></p>
+        <p class="fw-semibold"><%= product.stock > 0 ? 'In stock' : 'Out of stock' %></p>
 
         <div class="mb-3 quantity-box">
           <label for="quantity" class="form-label fw-semibold">Quantity</label>

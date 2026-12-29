@@ -13,6 +13,15 @@ app.use(express.static(path.join(__dirname, 'public')));
 
 app.use('/', productRoutes);
 
+app.use((req, res) => {
+  res.status(404).render('404', { title: 'Page not found', message: 'Page not found' });
+});
+
+app.use((err, req, res, next) => {
+  console.error(err);
+  res.status(500).render('500', { title: 'Something went wrong' });
+});
+
 mongoose.connect(process.env.MONGO_URI)
   .then(() => {
     console.log('Connected to MongoDB');
