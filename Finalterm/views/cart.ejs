@@ -1,0 +1,58 @@
+<%- include('partials/header') %>
+
+<main class="container py-4 flex-grow-1">
+  <h1 class="h3 mb-4">Your Cart</h1>
+
+  <% if (items.length === 0) { %>
+    <p>Your cart is empty</p>
+    <a href="/" class="btn btn-dark">Back to shop</a>
+  <% } else { %>
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead>
+          <tr>
+            <th>Image</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th class="text-end">Line total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% items.forEach((item) => { %>
+            <tr>
+              <td><img src="<%= item.product.image %>" alt="<%= item.product.name %>" width="70"></td>
+              <td><a href="/products/<%= item.product._id %>" class="text-reset"><%= item.product.name %></a></td>
+              <td class="price">Rs. <%= item.product.price.toFixed(2) %></td>
+              <td><%= item.qty %></td>
+              <td class="text-end price">Rs. <%= item.lineTotal.toFixed(2) %></td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="row justify-content-end">
+      <div class="col-12 col-md-5 col-lg-4">
+        <div class="d-flex justify-content-between">
+          <span>Subtotal</span>
+          <span>Rs. <%= subtotal.toFixed(2) %></span>
+        </div>
+        <div class="d-flex justify-content-between">
+          <span>Shipping</span>
+          <span><%= shipping === 0 ? 'Free' : 'Rs. ' + shipping.toFixed(2) %></span>
+        </div>
+        <hr>
+        <div class="d-flex justify-content-between detail-price">
+          <span>Total</span>
+          <span>Rs. <%= total.toFixed(2) %></span>
+        </div>
+        <% if (remaining > 0) { %>
+          <p class="text-muted mt-2">Add Rs. <%= remaining.toFixed(2) %> more for free shipping</p>
+        <% } %>
+      </div>
+    </div>
+  <% } %>
+</main>
+
+<%- include('partials/footer') %>

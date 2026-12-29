@@ -6,6 +6,33 @@ const router = express.Router();
 
 const N = 94;
 const Q = (N % 5) + 3;
+const T = N * 100;
+const SHIPPING = 250;
+
+router.get('/', async (req, res) => {
+  const cart = req.session.cart || [];
+  const ids = cart.map((entry) => entry.productId);
+  const products = await Product.find({ _id: { $in: ids } });
+
+  const items = cart
+    .map((entry) => {
+      const product = products.find((p) => p.id === entry.productId);
+      return product && { product, qty: entry.qty, lineTotal: product.price * entry.qty };
+    })
+    .filter(Boolean);
+
+  const subtotal = items.reduce((sum, item) => sum + item.lineTotal, 0);
+  const shipping = subtotal >= T ? 0 : SHIPPING;
+
+  res.render('cart', {
+    title: 'Cart',
+    items,
+    subtotal,
+    shipping,
+    total: subtotal + shipping,
+    remaining: T - subtotal,
+  });
+});
 
 router.post('/add/:id', async (req, res) => {
   const { id } = req.params;
