@@ -6,12 +6,15 @@ const session = require('express-session');
 const flash = require('connect-flash');
 const productRoutes = require('./routes/products');
 const cartRoutes = require('./routes/cart');
+const locals = require('./middleware/locals');
+const requestLogger = require('./middleware/requestLogger');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
 
 app.set('view engine', 'ejs');
 app.set('views', path.join(__dirname, 'views'));
+app.use(requestLogger);
 app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.urlencoded({ extended: false }));
 app.use(session({
@@ -21,10 +24,7 @@ app.use(session({
   cookie: { httpOnly: true, sameSite: 'lax', maxAge: 60 * 60 * 1000 },
 }));
 app.use(flash());
-app.use((req, res, next) => {
-  res.locals.flash = { success: req.flash('success'), error: req.flash('error') };
-  next();
-});
+app.use(locals);
 
 app.use('/', productRoutes);
 app.use('/cart', cartRoutes);
