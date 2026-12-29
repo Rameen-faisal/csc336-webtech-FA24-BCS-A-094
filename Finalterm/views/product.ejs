@@ -1,0 +1,27 @@
+<%- include('partials/header') %>
+  <main class="container py-4 flex-grow-1">
+    <div class="row g-4">
+      <div class="col-12 col-md-6">
+        <img src="https://images.unsplash.com/photo-1620799139507-2a76f79a2f4d?w=1000&q=80&auto=format&fit=crop" class="img-fluid w-100" alt="Graphic Print T-Shirt">
+      </div>
+
+      <div class="col-12 col-md-6">
+        <h1 class="h2">Graphic Print T-Shirt</h1>
+        <p class="detail-price">Rs. 1,990</p>
+
+        <p>
+          A soft, breathable 100% cotton t-shirt with a bold front graphic print. Regular fit with a
+          ribbed crew neck, made for everyday comfort.
+        </p>
+
+        <div class="mb-3 quantity-box">
+          <label for="quantity" class="form-label fw-semibold">Quantity</label>
+          <input type="number" id="quantity" class="form-control" value="1" min="1">
+        </div>
+
+        <button type="button" class="btn btn-dark btn-lg w-100">Add to Cart</button>
+      </div>
+    </div>
+  </main>
+
+<%- include('partials/footer') %>
