@@ -16,6 +16,7 @@
             <th>Price</th>
             <th>Quantity</th>
             <th class="text-end">Line total</th>
+            <th></th>
           </tr>
         </thead>
         <tbody>
@@ -24,13 +25,31 @@
               <td><img src="<%= item.product.image %>" alt="<%= item.product.name %>" width="70"></td>
               <td><a href="/products/<%= item.product._id %>" class="text-reset"><%= item.product.name %></a></td>
               <td class="price">Rs. <%= item.product.price.toFixed(2) %></td>
-              <td><%= item.qty %></td>
+              <td>
+                <form action="/cart/update/<%= item.product._id %>" method="POST" class="d-flex gap-2">
+                  <div class="input-group flex-nowrap" style="width: 130px;">
+                    <button type="button" class="btn btn-outline-dark btn-sm" onclick="this.nextElementSibling.stepDown()">&minus;</button>
+                    <input type="number" name="quantity" value="<%= item.qty %>" min="0" class="form-control form-control-sm text-center">
+                    <button type="button" class="btn btn-outline-dark btn-sm" onclick="this.previousElementSibling.stepUp()">+</button>
+                  </div>
+                  <button type="submit" class="btn btn-dark btn-sm">Update</button>
+                </form>
+              </td>
               <td class="text-end price">Rs. <%= item.lineTotal.toFixed(2) %></td>
+              <td class="text-end">
+                <form action="/cart/remove/<%= item.product._id %>" method="POST">
+                  <button type="submit" class="btn btn-outline-danger btn-sm">Remove</button>
+                </form>
+              </td>
             </tr>
           <% }) %>
         </tbody>
       </table>
     </div>
+
+    <form action="/cart/clear" method="POST" class="mb-3">
+      <button type="submit" class="btn btn-outline-dark">Clear cart</button>
+    </form>
 
     <div class="row justify-content-end">
       <div class="col-12 col-md-5 col-lg-4">
